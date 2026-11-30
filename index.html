@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Travel Agency | Explore the World</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="main.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark ">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span style="color: var(--primary-color);">Wander</span>lust
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-primary ms-lg-3">Book Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="display-3 fw-bold mb-4">Discover Your Next Adventure</h1>
+                <p class="lead mb-5">Explore the world's most beautiful destinations with our expertly crafted travel
+                    packages. Let us take you on a journey you'll never forget.</p>
+                <a href="#destinations" class="btn btn-primary btn-lg me-2">Explore Tours</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Form -->
+    <!-- <section class="py-5 bg-light" style="margin-top: -50px;">
+        <div class="container">
+            <div class="search-form">
+                <h4 class="mb-4 text-center">Find Your Perfect Trip</h4>
+                <form class="row g-3">
+                    <div class="col-md-6">
+                        <label for="destination" class="form-label">Destination</label>
+                        <select class="form-select" id="destination">
+                            <option selected>Choose...</option>
+                            <option>Bali, Indonesia</option>
+                            <option>Santorini, Greece</option>
+                            <option>Kyoto, Japan</option>
+                            <option>Paris, France</option>
+                            <option>New York, USA</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="travel-date" class="form-label">Travel Date</label>
+                        <input type="date" class="form-control" id="travel-date">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="duration" class="form-label">Duration</label>
+                        <select class="form-select" id="duration">
+                            <option selected>Choose...</option>
+                            <option>Weekend Getaway (2-3 days)</option>
+                            <option>Short Break (4-7 days)</option>
+                            <option>Extended Vacation (8-14 days)</option>
+                            <option>Long Stay (15+ days)</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="travelers" class="form-label">Travelers</label>
+                        <select class="form-select" id="travelers">
+                            <option selected>1 Adult</option>
+                            <option>2 Adults</option>
+                            <option>3 Adults</option>
+                            <option>4 Adults</option>
+                            <option>Family Package</option>
+                        </select>
+                    </div>
+                    <div class="col-12 text-center">
+                        <button type="submit" class="btn btn-primary btn-lg px-5">Search</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="display-5 fw-bold">Featured Destinations</h2>
+                <p class="text-muted">Discover our most popular travel destinations</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Destination 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card card h-100">
+                        <div class="destination-img">
+                            <img src="images/Trip1.jpg" class="card-img-top"
+                                alt="Tropical beach in Bali with palm trees and turquoise water">
+                            <div class="price-tag">$1,299</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="badge bg-primary">7 Days</span>
+                                <span class="text-muted"><i class="fas fa-map-marker-alt me-1"></i> Bali,
+                                    Indonesia</span>
+                            </div>
+                            <h5 class="card-title">Bali Tropical Adventure</h5>
+                            <p class="card-text">Experience the magical island of Bali with our comprehensive tour
+                                package including luxury resorts.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span class="ms-1">4.7</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card card h-100">
+                        <div class="destination-img">
+                            <img src="images/Trip2.png"
+                                class="card-img-top"
+                                alt="White-washed buildings with blue domes overlooking Aegean Sea in Santorini">
+                            <div class="price-tag">$1,799</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="badge bg-primary">10 Days</span>
+                                <span class="text-muted"><i class="fas fa-map-marker-alt me-1"></i> Santorini,
+                                    Greece</span>
+                            </div>
+                            <h5 class="card-title">Greek Island Retreat</h5>
+                            <p class="card-text">Discover the breathtaking beauty of Santorini with sunset views from
+                                Oia and private yacht tours.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span class="ms-1">5.0</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card card h-100">
+                        <div class="destination-img">
+                            <img src="images/Trip3.png"
+                                class="card-img-top" alt="Traditional Japanese temple with cherry blossoms in Kyoto">
+                            <div class="price-tag">$2,199</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="badge bg-primary">14 Days</span>
+                                <span class="text-muted"><i class="fas fa-map-marker-alt me-1"></i> Kyoto, Japan</span>
+                            </div>
+                            <h5 class="card-title">Japanese Cultural Journey</h5>
+                            <p class="card-text">Immerse yourself in traditional Japan with tea ceremonies, temple
+                                visits, and authentic ryokan stays.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span class="ms-1">4.5</span>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-primary btn-lg px-4">View All Destinations</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Image Slider -->
+    <section class="py-5">
+        <div class="container">
+            <div id="destinationCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/Slider1.jpeg"
+                            class="d-block w-100 rounded" alt="Tropical beach paradise"
+                            style="height: 500px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Explore Tropical Paradises</h5>
+                            <p>Discover the most beautiful beaches around the world</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/Slider2.jpeg" class="d-block w-100 rounded"
+                            alt="Mountain adventure" style="height: 500px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Mountain Adventures</h5>
+                            <p>Experience breathtaking mountain destinations</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/Slider3.jpg"
+                            class="d-block w-100 rounded" alt="City exploration"
+                            style="height: 500px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>City Explorations</h5>
+                            <p>Discover vibrant cities and rich cultures</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#destinationCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#destinationCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="display-5 fw-bold">Our Services</h2>
+                <p class="text-muted">We provide comprehensive travel solutions</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Destination Planning</h4>
+                        <p>Our experts will help you choose the perfect destination based on your preferences and
+                            budget.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <h4>Luxury Accommodations</h4>
+                        <p>We partner with the finest hotels and resorts to ensure your comfort and satisfaction.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <h4>Personalized Itineraries</h4>
+                        <p>Tailored daily schedules designed to maximize your experience at each destination.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h4>Flight Bookings</h4>
+                        <p>We handle all flight arrangements with the best airlines and convenient connections.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h4>Transportation</h4>
+                        <p>Private transfers and car rentals arranged for seamless travel between locations.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>24/7 Support</h4>
+                        <p>Our dedicated support team is available round-the-clock to assist you during your trip.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="images/AboutImage.jpg"
+                        alt="Travel agency team planning trips around a world map" class="img-fluid rounded hover-zoom">
+                    <style>
+                        .hover-zoom {
+                            transition: transform 0.3s ease;
+                        }
+
+                        .hover-zoom:hover {
+                            transform: scale(1.03);
+                        }
+                    </style>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">About Wanderlust Travel</h2>
+                    <p class="lead mb-4">Making dream vacations a reality since 2010.</p>
+                    <p>Founded by passionate travelers, Wanderlust Travel has been creating unforgettable journeys for
+                        over a decade. Our team of expert travel consultants combines local knowledge with global
+                        expertise to craft personalized travel experiences.</p>
+                    <p>We believe travel is about more than just visiting places - it's about creating meaningful
+                        connections with cultures, landscapes, and people around the world.</p>
+                    <div class="row mt-4 gx-2 gy-3">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary text-white rounded-circle p-3 me-3 icon">
+                                    <i class="fas fa-globe-americas fa-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">50+ Countries</h5>
+                                    <small class="text-muted">We operate worldwide</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary text-white rounded-circle p-3 me-3 icon">
+                                    <i class="fas fa-users fa-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">10,000+ Clients</h5>
+                                    <small class="text-muted">Happy travelers</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary text-white rounded-circle p-3 me-3 icon">
+                                    <i class="fas fa-award fa-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">15 Awards</h5>
+                                    <small class="text-muted">Industry recognition</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary text-white rounded-circle p-3 me-3 icon">
+                                    <i class="fas fa-smile fa-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">98% Satisfaction</h5>
+                                    <small class="text-muted">Repeat customers</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <!-- <section class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="display-5 fw-bold">What Our Clients Say</h2>
+                <p class="text-muted">Hear from travelers who've experienced our services</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class=" image">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                class="testimonial-img " alt="Smiling woman traveler in her 30s with curly brown hair">
+
+                        </div>
+
+                        <div class="rating text-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-center mb-4">"The Bali trip organized by Wanderlust exceeded all our
+                            expectations. Every detail was perfect!"</p>
+                        <h5 class="text-center mb-1">Sarah Johnson</h5>
+                        <p class="text-muted text-center small">New York, USA</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1c6c78ed-7d7a-4fc0-8c23-4daf4516bc62.png"
+                                class="testimonial-img" alt="Middle-aged businessman with glasses wearing a suit">
+
+                        </div>
+
+                        <div class="rating text-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="text-center mb-4">"Their Japan itinerary was flawless. We experienced authentic
+                            culture without any hassles."</p>
+                        <h5 class="text-center mb-1">Michael Rodriguez</h5>
+                        <p class="text-muted text-center small">Toronto, Canada</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c185fcd5-7efb-4b13-b557-e7638414c3fd.png"
+                                class="testimonial-img" alt="Retired couple smiling with sunset in background">
+
+                        </div>
+
+                        <div class="rating text-center">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-center mb-4">"The attention to detail was incredible. Our anniversary trip to
+                            Santorini was magical thanks to Wanderlust."</p>
+                        <h5 class="text-center mb-1">Emily & David Chen</h5>
+                        <p class="text-muted text-center small">London, UK</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="newsletter">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-4">Subscribe to Our Newsletter</h2>
+                    <p class="lead mb-5">Get exclusive travel deals, tips, and destination inspiration delivered
+                        straight to your inbox.</p>
+                    <form class="row g-2 align-items-center">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control" placeholder="Your email address">
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check text-start">
+                                <input class="form-check-input" type="checkbox" id="newsletterConsent" checked>
+                                <label class="form-check-label small" for="newsletterConsent">
+                                    I agree to receive email updates and promotional offers
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="display-5 fw-bold">Contact Us</h2>
+                <p class="text-muted">We'd love to hear from you</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Get in Touch</h4>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="John Doe">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email"
+                                        placeholder="example@example.com">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="+1 (123) 456-7890">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Your Message</label>
+                                    <textarea class="form-control" id="message" rows="4"
+                                        placeholder="Tell us about your travel plans..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="mb-4">Our Office</h4>
+                            <div class="mb-4">
+                                <h5><i class="fas fa-map-marker-alt text-primary me-2"></i> Address</h5>
+                                <p>123 Travel Street, Suite 456<br>New York, NY 10001, USA</p>
+                            </div>
+                            <div class="mb-4">
+                                <h5><i class="fas fa-phone-alt text-primary me-2"></i> Phone</h5>
+                                <p>+1 (212) 555-0189</p>
+                            </div>
+                            <div class="mb-4">
+                                <h5><i class="fas fa-envelope text-primary me-2"></i> Email</h5>
+                                <p>info@wanderlusttravel.com</p>
+                            </div>
+                            <div class="mb-4">
+                                <h5><i class="fas fa-clock text-primary me-2"></i> Hours</h5>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed
+                                </p>
+                            </div>
+                            <!-- <div>
+                                <h5><i class="fas fa-globe text-primary me-2"></i> Social Media</h5>
+                                <div class="social-icons mt-2">
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="footer-links">
+                        <h5>Wanderlust Travel</h5>
+                        <p>Crafting unforgettable travel experiences since 2010.</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#destinations">Destinations</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="footer-links">
+                        <h5>Support</h5>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Booking Policy</a></li>
+                            <li><a href="#">Cancellation Policy</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <div class="footer-links">
+                        <h5>Payment Methods</h5>
+                        <div class="payment-icons mb-3">
+                            <i class="fab fa-cc-visa fa-2x me-2"></i>
+                            <i class="fab fa-cc-mastercard fa-2x me-2"></i>
+                            <i class="fab fa-cc-amex fa-2x me-2"></i>
+                            <i class="fab fa-cc-paypal fa-2x"></i>
+                        </div>
+                        <h5>Newsletter</h5>
+                        <form class="mb-3">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Your email">
+                                <button class="btn btn-primary" type="button">Go</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="mt-4 mb-3">
+
+            <div class="row">
+                <div class="col-md-6 text-center mx-auto">
+                    <p class="small mb-0">&copy; 2025 Wanderlust Travel Agency. All rights reserved.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="btn btn-primary btn-lg back-to-top shadow"
+        style="position: fixed; bottom: 20px; right: 20px; display: none;">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
